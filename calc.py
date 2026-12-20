@@ -21,3 +21,8 @@ def divide(a, b):
     if b == 0:
         raise ValueError("division by zero")
     return a / b
+
+
+def power(a, b):
+    """Return a raised to the power b."""
+    return a ** b

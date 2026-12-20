@@ -1,6 +1,6 @@
 import pytest
 
-from calc import add, divide, multiply, subtract
+from calc import add, divide, multiply, power, subtract
 
 
 def test_add():
@@ -18,3 +18,11 @@ def test_multiply():
 def test_divide_by_zero():
     with pytest.raises(ValueError):
         divide(1, 0)
+
+
+def test_power():
+    assert power(2, 10) == 1024
+
+
+def test_power_zero_exponent():
+    assert power(5, 0) == 1
